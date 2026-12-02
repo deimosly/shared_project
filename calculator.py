@@ -1,5 +1,5 @@
 def add(left, right):
-    return left + right
+    return int(left) + int(right)
 
 
 def subtract(left, right):
